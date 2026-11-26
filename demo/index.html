@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Try TextClean Kit: clean and normalize text locally in your browser, with multilingual and emoji support."
+    />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self'; style-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'"
+    />
+    <title>TextClean Kit — Live playground</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="./styles.css" />
+    <script type="module" src="./main.js"></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="./"
+        ><span class="brand-icon" aria-hidden="true">T<span>k</span></span>
+        TextClean Kit</a
+      >
+      <nav aria-label="Project">
+        <a href="https://github.com/mfaisal5333/textclean-kit">GitHub</a
+        ><a href="https://github.com/mfaisal5333/textclean-kit#installation"
+          >Installation</a
+        >
+      </nav>
+    </header>
+    <main>
+      <section class="intro">
+        <p class="eyebrow">THE TEXT PLAYGROUND · V1.0.0</p>
+        <h1>A little cleanup.<br /><span>A lot more clarity.</span></h1>
+        <p>
+          Clean up whitespace, hidden characters, and repeated lines.<br
+            class="desktop-break"
+          />
+          Your words, languages, and emojis stay yours.
+        </p>
+        <div class="badges">
+          <span>Zero dependencies</span><span>Runs in your browser</span
+          ><span>Open source · MIT</span>
+        </div>
+      </section>
+      <div class="workspace">
+        <aside class="operations" aria-labelledby="operations-title">
+          <div class="section-heading">
+            <h2 id="operations-title">Make it your own</h2>
+            <span id="enabled-count">0 of 6 on</span>
+          </div>
+          <p class="hint">Choose what to clean. Everything is opt-in.</p>
+          <div class="toggle-list">
+            <label class="toggle-row"
+              ><span
+                ><strong>Normalize line breaks</strong
+                ><small>CRLF and CR → LF</small></span
+              ><input
+                type="checkbox"
+                name="normalizeLineBreaks"
+                role="switch" /><span class="switch" aria-hidden="true"></span
+            ></label>
+            <label class="toggle-row"
+              ><span
+                ><strong>Remove control characters</strong
+                ><small>Keep tabs and line breaks</small></span
+              ><input
+                type="checkbox"
+                name="removeControlCharacters"
+                role="switch" /><span class="switch" aria-hidden="true"></span
+            ></label>
+            <label class="toggle-row"
+              ><span
+                ><strong>Remove invisible characters</strong
+                ><small>Zero-width spaces, word joiners, BOMs</small></span
+              ><input
+                type="checkbox"
+                name="removeInvisibleCharacters"
+                role="switch" /><span class="switch" aria-hidden="true"></span
+            ></label>
+            <label class="toggle-row"
+              ><span
+                ><strong>Normalize whitespace</strong
+                ><small>Collapse spaces and trim each line</small></span
+              ><input
+                type="checkbox"
+                name="normalizeWhitespace"
+                role="switch" /><span class="switch" aria-hidden="true"></span
+            ></label>
+            <label class="toggle-row"
+              ><span
+                ><strong>Remove empty lines</strong
+                ><small>Drop blank and space-only lines</small></span
+              ><input
+                type="checkbox"
+                name="removeEmptyLines"
+                role="switch" /><span class="switch" aria-hidden="true"></span
+            ></label>
+            <label class="toggle-row"
+              ><span
+                ><strong>Remove duplicate lines</strong
+                ><small>Keep the first exact occurrence</small></span
+              ><input
+                type="checkbox"
+                name="removeDuplicateLines"
+                role="switch" /><span class="switch" aria-hidden="true"></span
+            ></label>
+          </div>
+          <div class="privacy">
+            <strong>Just between you and your browser.</strong>
+            <p>
+              Your text stays on this page. No server, uploads, analytics, or
+              saved history.
+            </p>
+          </div>
+        </aside>
+        <section class="editor" aria-label="Text cleaning playground">
+          <div class="editor-toolbar">
+            <span class="live-label">Live preview</span>
+            <div>
+              <button id="example" type="button">Load example</button
+              ><button id="clear" type="button">Clear text</button>
+            </div>
+          </div>
+          <div class="text-panels">
+            <div class="text-panel">
+              <div class="panel-title">
+                <label for="input">Your input</label><span>EDITABLE</span>
+              </div>
+              <textarea
+                id="input"
+                placeholder="Paste or type your text here…"
+                spellcheck="false"
+              ></textarea>
+              <p id="input-count" class="counts">0 characters · 0 lines</p>
+            </div>
+            <div class="text-panel output-panel">
+              <div class="panel-title">
+                <label for="output">Cleaned output</label><span>RESULT</span>
+              </div>
+              <textarea
+                id="output"
+                readonly
+                placeholder="Your cleaned text appears here…"
+                spellcheck="false"
+              ></textarea>
+              <p id="output-count" class="counts">0 characters · 0 lines</p>
+            </div>
+          </div>
+          <div class="editor-footer">
+            <p id="status" role="status" aria-live="polite">
+              Ready when you are.
+            </p>
+            <button id="copy" class="primary" type="button" disabled>
+              Copy output
+            </button>
+          </div>
+        </section>
+      </div>
+      <p class="footnote">
+        Powered by the actual TextClean Kit library. Character counts use
+        Unicode code points; joined emojis may count as several characters. Line
+        counts recognize CRLF, CR, and LF.
+      </p>
+      <noscript
+        >This playground requires JavaScript. You can still download the library
+        from GitHub Releases.</noscript
+      >
+    </main>
+    <footer>
+      <span>Small tools. Thoughtful defaults.</span
+      ><a
+        href="https://github.com/mfaisal5333/textclean-kit/releases/tag/v1.0.0"
+        >Download v1.0.0</a
+      >
+    </footer>
+  </body>
+</html>

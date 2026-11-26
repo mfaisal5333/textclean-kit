@@ -6,6 +6,10 @@ declarations and source maps; unused exports can be tree-shaken.
 
 **Version:** 1.0.0. Distributed through [GitHub Releases](https://github.com/mfaisal5333/textclean-kit/releases/tag/v1.0.0); not published to the npm registry.
 
+## Live demo
+
+[Try the interactive playground](https://mfaisal5333.github.io/textclean-kit/) — toggle all six operations, compare input and output, and copy the result. Text is processed locally in your browser.
+
 ## Installation
 
 ```sh
@@ -119,7 +123,9 @@ npm run check
 
 `npm run test:watch` runs Vitest interactively. `npm run format` applies Prettier.
 Build artifacts are generated under `dist/`. CI validates Node.js 22 and 24 and
-checks the npm package contents. There is no automatic publishing workflow.
+checks the npm package contents. There is no automatic package publishing workflow. The demo deploys to GitHub Pages on pushes to `main`.
+
+Build the demo with `npm run build:demo`, then serve `.site/` using any static HTTP server. It imports the production ESM build of this library; no backend or runtime dependencies are required.
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) and [CHANGELOG.md](CHANGELOG.md).
 Licensed under [MIT](LICENSE).
