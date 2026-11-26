@@ -4,13 +4,17 @@ Small, modular TypeScript utilities for predictable text cleaning in Node.js and
 modern browsers. Zero runtime dependencies. ESM and CommonJS builds include type
 declarations and source maps; unused exports can be tree-shaken.
 
-**Version:** 1.0.0.
+**Version:** 1.0.0. Distributed through [GitHub Releases](https://github.com/mfaisal5333/textclean-kit/releases/tag/v1.0.0); not published to the npm registry.
 
 ## Installation
 
 ```sh
-npm install textclean-kit
+npm install https://github.com/mfaisal5333/textclean-kit/releases/download/v1.0.0/textclean-kit-1.0.0.tgz
 ```
+
+This installs the prebuilt package, including ESM, CommonJS, and TypeScript
+declarations. No npm account or authentication is required. Imports use
+`textclean-kit` as shown below.
 
 To build and install from a checkout:
 
