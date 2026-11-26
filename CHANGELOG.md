@@ -2,7 +2,7 @@
 
 All notable changes are documented here. This project follows Semantic Versioning.
 
-## 1.0.0 — Unreleased
+## 1.0.0 — 2026-11-26
 
 - Add seven modular text cleaning functions and typed, opt-in cleaning options.
 - Preserve multilingual text and emoji joiners and variation selectors.

@@ -4,17 +4,15 @@ Small, modular TypeScript utilities for predictable text cleaning in Node.js and
 modern browsers. Zero runtime dependencies. ESM and CommonJS builds include type
 declarations and source maps; unused exports can be tree-shaken.
 
-**Status:** initial release; not yet published to npm.
+**Version:** 1.0.0.
 
 ## Installation
-
-After the package is published:
 
 ```sh
 npm install textclean-kit
 ```
 
-To try this checkout before publication:
+To build and install from a checkout:
 
 ```sh
 npm ci
